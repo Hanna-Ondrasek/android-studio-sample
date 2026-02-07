@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginBottom="2sp">
+
+    <LinearLayout
+        android:id="@+id/createContactPop"
+        android:layout_width="228dp"
+        android:layout_height="319dp"
+        android:background="#B6B6B6"
+        android:orientation="vertical"
+        android:visibility="visible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="TextSizeCheck">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:text="Hello new user! Please enter a contact."
+            tools:ignore="HardcodedText" />
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/addName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:hint="Name"
+            android:textSize="12sp"
+            tools:ignore="HardcodedText,TextContrastCheck,TouchTargetSizeCheck" />
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/addPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10sp"
+            android:hint="Phone Number"
+            android:textSize="12sp"
+            tools:ignore="HardcodedText,TextContrastCheck,TouchTargetSizeCheck" />
+
+        <Button
+            android:id="@+id/submitContact"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="60dp"
+            android:onClick="saveContact"
+            android:text="Save"
+            tools:ignore="HardcodedText,UsingOnClickInXml,TextContrastCheck" />
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/call911"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:backgroundTint="#FD0101"
+        android:onClick="call911"
+        android:text="Call 911"
+        android:textSize="30sp"
+        app:iconTint="@color/black"
+        app:layout_constraintBottom_toTopOf="@+id/localEmergencyCall"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="HardcodedText,TextSizeCheck,UsingOnClickInXml" />
+
+    <Button
+        android:id="@+id/localEmergencyCall"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="250dp"
+        android:layout_height="100dp"
+        android:backgroundTint="#FF9800"
+        android:onClick="callLocalEmergency"
+        android:text="Local Emergency"
+        android:textColor="#795548"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toTopOf="@+id/callMeButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/call911"
+        tools:ignore="HardcodedText,TextSizeCheck,UsingOnClickInXml" />
+
+    <Button
+        android:id="@+id/callMeButton"
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="200dp"
+        android:layout_height="100dp"
+        android:backgroundTint="#2196F3"
+        android:onClick="callMe"
+        android:text="CALL ME"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/localEmergencyCall"
+        tools:ignore="HardcodedText,TextSizeCheck,UsingOnClickInXml" />
+
+    <ImageButton
+        android:id="@+id/goToSettings"
+        android:layout_width="70dp"
+        android:layout_height="68dp"
+        android:backgroundTint="@android:color/transparent"
+        android:contentDescription="@android:string/untitled"
+        android:foregroundTint="#E60909"
+        android:onClick="goToSettings"
+        android:tint="#3F51B5"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@android:drawable/ic_dialog_info"
+        tools:ignore="UseAppTint,UsingOnClickInXml" />
+
+    <TextView
+        android:id="@+id/companyName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="cursive"
+        android:text="Safety Buddy"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:ignore="HardcodedText" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
